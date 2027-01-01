@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mint a MoonPod</title>
+<meta name="description" content="Mint a Genesis Pod, one of 888 numbered NFTs for the MoonPod message plate. 0.1 ETH each.">
+<link rel="canonical" href="https://moonpod.space/mint.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MoonPod"><meta property="og:url" content="https://moonpod.space/mint.html">
+<meta property="og:title" content="Mint a MoonPod"><meta property="og:description" content="Mint a Genesis Pod, one of 888 numbered NFTs for the MoonPod message plate. 0.1 ETH each.">
+<meta property="og:image" content="https://moonpod.space/card-2027.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A metal plate etched with 888 messages. One sentence on the Moon.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@MoonPodSpace">
+<meta name="theme-color" content="#181836">
+<link rel="icon" href="logo-512.png" type="image/png"><link rel="apple-touch-icon" href="logo-512.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="nebula" aria-hidden="true"></div><canvas id="space-canvas" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo-512.png" alt="" width="38" height="38"><span class="word">MoonPod</span></a>
+<nav aria-label="Main"><a href="mint.html">Mint</a><a href="index.html#today">Where we are</a><a href="whitepaper.html">White paper</a><a href="faq.html">Questions</a></nav>
+</div></header>
+<main id="main">
+<section><div class="wrap sale">
+<div class="stack">
+<p class="pill">Mint open</p>
+<h1>Mint a MoonPod.</h1>
+<p class="lead">One of 888 numbered Genesis Pods, made to hold your message on the plate we are sending to the Moon.</p>
+<img src="pod-public.jpg" width="640" height="640" alt="Pod art: a glowing pink egg held by a blue crescent moon" style="width:100%;max-width:420px;height:auto;border-radius:18px">
+<div><div class="meter" role="progressbar" aria-label="Pods minted" aria-valuemin="0" aria-valuemax="888" id="meter"><i></i></div>
+<p><strong id="minted">888 Pods in total</strong></p></div>
+</div>
+<div class="buy stack">
+<div><label for="qty">How many Pods?</label><select id="qty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<p class="dim small">0.1 ETH each, plus the network fee. Up to 5 per wallet.</p>
+<div><p class="dim small">Total</p><p class="out" id="out" aria-live="polite">0.1 ETH</p></div>
+<div class="card stack" style="padding:1rem 1.2rem"><p class="small"><strong>Read this before you mint</strong></p>
+<ul class="plain small"><li>This is real ETH on Ethereum.</li><li>The ride is not confirmed yet. Missions can be late, fail or never fly.</li><li>The contract has no refund button, so treat a mint as final.</li><li>A Pod is a collectible, not an investment.</li></ul></div>
+<label class="small" style="font-weight:400"><input type="checkbox" id="agree"> I am 18 or older, I have read this, and I still want a Pod.</label>
+<div class="row"><button class="btn pink" id="go">Connect wallet</button></div>
+<p class="msg small" id="msg" role="status"></p>
+<div class="row" id="wallets" hidden></div>
+<div id="after" class="stack" hidden><h3>Your Pod is minted.</h3><p>Now send us your message for the plate.</p><div class="row"><a class="btn" id="tell" href="mailto:mission@moonpod.space">Send your message</a><a class="btn ghost" id="share" target="_blank" rel="noopener">Post it on X</a></div></div>
+<p class="dim small">Contract: <a href="https://etherscan.io/address/0x82d13340CEaF373884Ed6dc48f0ceD79954BDc76#code" target="_blank" rel="noopener">0x82d1…Dc76, verified on Etherscan</a>. Only mint on moonpod.space.</p>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>How it works</h2>
+<ol class="path three">
+<li><h3>Mint</h3><p>Connect a wallet with a little over 0.1 ETH and confirm. The Pod lands in your wallet as an NFT.</p></li>
+<li><h3>Write</h3><p>Send us one message of up to 88 letters, or one simple line drawing, with your Pod number.</p></li>
+<li><h3>Ride</h3><p>We etch the plate and put it on a commercial lander. We will name the ride once it is confirmed.</p></li>
+</ol>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>To the Moon. Literally.<br>MoonPod is a project of Opin Global. © 2027</p>
+<a href="https://x.com/MoonPodSpace">X</a><a href="https://t.me/moonpodofficial">Telegram</a><a href="https://discord.gg/68HTfaNA2M">Discord</a>
+<a href="mailto:mission@moonpod.space">mission@moonpod.space</a><a href="terms-of-service.html">Terms</a><a href="privacy-policy.html">Privacy</a>
+</div></footer>
+<script src="mint.js"></script>
+<script src="animations.js"></script>
+</body>
+</html>

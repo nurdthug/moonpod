@@ -112,3 +112,6 @@ footer{background:rgba(10,15,30,.9)}
 .pods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin-top:1.8rem}.pods figure{margin:0}.pods img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}.pods figcaption{margin-top:.8rem}.pods strong{font-family:Orbitron,sans-serif;color:var(--blue)}
 @media(max-width:560px){.pods{grid-template-columns:1fr 1fr}}
 .btn.pink:disabled{background:#2b3557;color:#b4bbd6;box-shadow:none;filter:none}
+ol.path.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){ol.path.three{grid-template-columns:1fr}}
+select{font:inherit;color:inherit;background:#0b0e1c;border:2px solid rgba(0,212,255,.35);border-radius:12px;padding:.7rem 1rem;width:100%}
