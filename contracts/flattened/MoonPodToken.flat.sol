@@ -4257,7 +4257,7 @@ abstract contract ERC20Permit is ERC20, IERC20Permit, EIP712, Nonces {
  *    change the fixed supply, or mint new tokens.
  *  - No transfer tax, no blacklist, no proxy/upgradeability.
  *
- * @dev WORKING SPECIFICATION (pending Rowland Akinduro's final approval before any
+ * @dev WORKING SPECIFICATION (pending the project owner's final approval before any
  *      mainnet deployment): total supply 8,888,888,888 whole tokens. The entire
  *      supply is minted to `initialHolder` (intended to be a multisig distributor),
  *      which then funds the vesting and presale contracts per the launch sequence.

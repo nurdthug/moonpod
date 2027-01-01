@@ -24,7 +24,7 @@ API key or a trusted RPC. **Do not move funds or change addresses without explic
 ## How to complete
 For each address, via Etherscan V2 (`https://api.etherscan.io/v2/api?chainid=1&...&apikey=KEY`)
 or a trusted RPC, record: `eth_getCode` (EOA vs contract), balance, first/last activity, token
-holdings, and any contract it owns (`owner()` / role checks). Then have Rowland confirm the
+holdings, and any contract it owns (`owner()` / role checks). Then have the project owner confirm the
 intended role of each.
 
 ## Recommendation

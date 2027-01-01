@@ -1,10 +1,10 @@
 # Tokenomics Decision Document
 
-Records the token decisions that require **Rowland Akinduro's explicit approval** before any
+Records the token decisions that require **the project owner's explicit approval** before any
 deployment. The contracts in `contracts/` are built against the *leading working specification*
 below, clearly labeled as pending. Nothing here is final until approved.
 
-## Decision 1 — Total supply (RESOLVED: 8,888,888,888 approved by Rowland, 2026-07-05)
+## Decision 1 — Total supply (RESOLVED: 8,888,888,888 approved by the project owner, 2026-07-05)
 | Source | Value |
 |---|---|
 | Live website | 1,000,000,000 |

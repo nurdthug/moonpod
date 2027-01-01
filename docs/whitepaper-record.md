@@ -2,7 +2,7 @@
 
 Faithful record of the **published** MoonPod Whitepaper **v1.1 (August 2025)**,
 `https://moonpod.space/whitepaper.html`. This is the canonical reference. Items here are part
-of the official record unless Rowland formally replaces them via a versioned update.
+of the official record unless the project owner formally replaces them via a versioned update.
 
 ## Positioning
 A decentralized space-exploration project letting global participants collectively fund and
@@ -39,7 +39,7 @@ possible future Polygon/Arbitrum; cryptographic proof of payload inclusion; miss
 certified aerospace logistics providers.
 
 ## Team & legal
-Rowland Akinduro (Founder & CEO), Brian Mock (Co-Founder & CFO). Operates under **Opin Global**.
+A project of **Opin Global**, which operates it.
 Contact **mission@moonpod.space**. Tokens/NFTs positioned as collectibles and governance tools,
 not securities (a positioning statement, **not** a legal determination — see `legal-claims-audit.md`).
 

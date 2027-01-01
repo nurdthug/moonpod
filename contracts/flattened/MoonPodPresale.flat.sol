@@ -961,7 +961,7 @@ abstract contract ReentrancyGuard {
  * per-wallet limits ALL in ETH (wei). This is the "Option 1" model recommended for
  * minimal oracle risk and simple auditing. USD figures in planning are references
  * only; the ETH values below are set at deploy time and are the binding terms.
- * The final pricing model and numbers require Rowland's explicit approval before any
+ * The final pricing model and numbers require the project owner's explicit approval before any
  * deployment — see docs/tokenomics-decision.md.
  *
  * Safety properties:

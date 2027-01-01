@@ -2,7 +2,7 @@
 
 Covers the staged deployment process, the moonpod.space DNS migration, and the mainnet-readiness
 items. **No mainnet deployment, fund movement, liquidity, public address, or public purchasing
-without Rowland's explicit written approval after testing and review.**
+without the project owner's explicit written approval after testing and review.**
 
 ## Stages (handoff Section 16)
 1. **Forensic audit** — `current-state-audit.md` (Section B PENDING on Replit export).

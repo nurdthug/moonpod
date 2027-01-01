@@ -56,7 +56,7 @@ keyed API). Nothing below is invented.
     → transfer roles to multisig → confirm allocations → publish verified addresses → enable UI →
     monitor → liquidity per plan. Approval-gated (`launch-checklist.md`).
 
-13. **Decisions requiring Rowland's approval.** Final supply (8.88B vs 1B); allocation; presale
+13. **Decisions requiring the project owner's approval.** Final supply (8.88B vs 1B); allocation; presale
     pricing model + numbers; vesting beneficiary/start/revocability; token feature set;
     multisig signers/threshold; rank thresholds; canonical Telegram handle. (`tokenomics-decision.md`)
 

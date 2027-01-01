@@ -5,7 +5,7 @@ The full operating brief is the handoff document:
 **`MoonPod_Complete_Claude_Handoff_Plain_Text.pdf`** (kept at the project root). Read it
 before making structural changes. This file summarizes it and records current status.
 
-Project owner: **Rowland Akinduro**. Legal entity: **Opin Global**. Domain: **moonpod.space**.
+Project owner and legal entity: **Opin Global**. Domain: **moonpod.space**.
 
 ## The concept
 MoonPod turns "to the moon" into a real lunar-payload mission. Two on-chain layers:
@@ -26,7 +26,7 @@ preserve fake counters or contradictory status labels; accept funds through plac
 logic; store secrets in Git; deploy to mainnet without explicit approval; move funds;
 publish unverified contract addresses; or treat the current website as the sole truth.
 **No mainnet deployment, fund movement, liquidity creation, public contract address, or
-public purchasing without explicit written approval from Rowland after testing and review.**
+public purchasing without explicit written approval from the project owner after testing and review.**
 
 ## Repository map
 ```
@@ -63,7 +63,7 @@ moonpod/
 
 ## Working specification
 - Token: name MoonPod, symbol MOONPOD, 18 decimals, fixed supply **8,888,888,888**
-  (**APPROVED by Rowland 2026-07-05**, resolving the website's 1,000,000,000 conflict;
+  (**APPROVED by the project owner 2026-07-05**, resolving the website's 1,000,000,000 conflict;
   see `docs/tokenomics-decision.md`). Pricing, multisig, and treasury still pending.
 - Allocations: presale 40%, liquidity 20%, ecosystem 20%, team 10% (2y vest / 6mo cliff),
   treasury 10%. These sum exactly to total supply in base units (asserted by tests).
