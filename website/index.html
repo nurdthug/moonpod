@@ -1,785 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>MoonPod - A Plan To Send Community Keepsakes To The Moon</title>
-  <meta name="description" content="MoonPod is a prelaunch plan to send community keepsakes to the Moon. No launch partner is signed and nothing is for sale." />
-  <meta name="keywords" content="MoonPod, MOONPOD token, crypto presale, lunar payload, moon mission, Genesis Pod, Ethereum, blockchain, meme coin" />
-  <meta name="author" content="MoonPod" />
-  
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@moonpodspace">
-  <meta name="twitter:creator" content="@moonpodspace">
-  <meta name="twitter:title" content="MoonPod - A Plan To Send Community Keepsakes To The Moon">
-  <meta name="twitter:description" content="A prelaunch plan to send community keepsakes to the Moon. No launch partner is signed and nothing is for sale.">
-  <meta name="twitter:image" content="https://moonpod.space/social-card.png">
-  
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://moonpod.space">
-  <meta property="og:title" content="MoonPod - A Plan To Send Community Keepsakes To The Moon">
-  <meta property="og:description" content="A prelaunch plan to send community keepsakes to the Moon. No launch partner is signed and nothing is for sale.">
-  <meta property="og:image" content="https://moonpod.space/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:site_name" content="MoonPod">
-  
-  <link rel="icon" href="logo.png" type="image/png" />
-  <link rel="shortcut icon" href="logo.png" type="image/png" />
-  <link rel="apple-touch-icon" href="logo.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
-  <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js" defer></script>
-  <script src="https://unpkg.com/@walletconnect/web3-provider@1.8.0/dist/umd/index.min.js" defer></script>
-  
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoonPod: leave one sentence on the Moon</title>
+<meta name="description" content="MoonPod is a plan to put 888 messages on the real Moon, etched into one metal plate. Prelaunch. Nothing is for sale yet.">
+<link rel="canonical" href="https://moonpod.space/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MoonPod"><meta property="og:url" content="https://moonpod.space/">
+<meta property="og:title" content="MoonPod: leave one sentence on the Moon"><meta property="og:description" content="MoonPod is a plan to put 888 messages on the real Moon, etched into one metal plate. Prelaunch. Nothing is for sale yet.">
+<meta property="og:image" content="https://moonpod.space/card-2027.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A metal plate etched with 888 messages. One sentence on the Moon.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@MoonPodSpace">
+<meta name="theme-color" content="#181836">
+<link rel="icon" href="logo-512.png" type="image/png"><link rel="apple-touch-icon" href="logo-512.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <div class="prelaunch-banner">PRELAUNCH: MoonPod is a plan. No launch partner is signed, nothing has flown, and nothing is for sale. Test contracts run on the Sepolia testnet.</div>
-  <canvas id="space-canvas"></canvas>
+<div class="nebula" aria-hidden="true"></div><canvas id="space-canvas" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo-512.png" alt="" width="38" height="38"><span class="word">MoonPod</span></a>
+<nav aria-label="Main"><a href="index.html#today">Where we are</a><a href="whitepaper.html">White paper</a><a href="faq.html">Questions</a></nav>
+</div></header>
+<main id="main">
 
-  <!-- SECTION A: Sticky Header / Navigation -->
-  <header class="site-header" id="site-header">
-    <div class="header-container">
-      <div class="header-logo">
-        <img src="logo.png" alt="MoonPod" class="header-logo-img" />
-        <span class="header-logo-text">MoonPod</span>
-      </div>
-      
-      <nav class="header-nav" id="header-nav">
-        <a href="#token-hero" class="nav-link">Token</a>
-        <a href="#how-it-works" class="nav-link">How It Works</a>
-        <a href="#utility" class="nav-link">Utility</a>
-        <a href="#roadmap" class="nav-link">Roadmap</a>
-        <a href="#faq" class="nav-link">FAQ</a>
-        <a href="#genesis-pods" class="nav-link">Genesis Pods</a>
-      </nav>
-      
-      <div class="header-actions">
-        <button class="header-connect-btn" id="header-connect-btn">
-          <i class="fas fa-wallet"></i>
-          <span>Connect Wallet</span>
-        </button>
-        <button class="mobile-menu-btn" id="mobile-menu-btn">
-          <i class="fas fa-bars"></i>
-        </button>
-      </div>
-    </div>
-    
-    <div class="mobile-nav" id="mobile-nav">
-      <a href="#token-hero" class="mobile-nav-link">Token</a>
-      <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
-      <a href="#utility" class="mobile-nav-link">Utility</a>
-      <a href="#roadmap" class="mobile-nav-link">Roadmap</a>
-      <a href="#faq" class="mobile-nav-link">FAQ</a>
-      <a href="#genesis-pods" class="mobile-nav-link">Genesis Pods</a>
-    </div>
-  </header>
+<section><div class="wrap hero">
+<div class="stack">
+<p class="pill">Prelaunch</p>
+<p class="tag">To the Moon. Literally.</p>
+<h1>Leave one sentence on the Moon.</h1>
+<p class="lead">MoonPod wants to etch 888 messages into one metal plate and land it on the real Moon. Write yours and see it on the plate.</p>
+<div><label for="line">Your sentence</label>
+<textarea id="line" rows="2" maxlength="88" placeholder="We were here, and we looked up."></textarea>
+<p class="dim small" id="left" aria-live="off">88 letters left</p></div>
+<div class="row"><a class="btn pink" id="mail" href="mailto:mission@moonpod.space">Email us your sentence</a><a class="btn ghost" id="post" href="https://x.com/MoonPodSpace" target="_blank" rel="noopener">Post it on X</a></div>
+<p class="dim small">It is free, and it does not reserve a place. We will email you when there is news.</p>
+</div>
+<div><div class="platebox"><canvas id="plate" width="1110" height="800" role="img" aria-label="Drawing of a metal plate with 888 small engraved messages, one of them highlighted"></canvas>
+<div class="lens" id="lens" aria-live="polite"><span>We were here, and we looked up.</span></div></div>
+<p class="dim small platenote">A drawing of the plan. The real plate has not been made.</p></div>
+</div></section>
 
-  <div class="content-wrapper">
-    <main>
-      <!-- SECTION B: MoonPod Token Hero -->
-      <section class="token-hero" id="token-hero">
-        <div class="token-hero-container">
-          <div class="token-hero-left">
-            <div class="token-status-badge">
-              <span class="status-dot"></span>
-              <span id="token-status-label">Prelaunch</span>
-            </div>
-            
-            <h1 class="token-hero-title">$MOONPOD</h1>
-            <p class="token-hero-subtitle">A plan to turn "to the Moon" into a real trip</p>
-            
-            <p class="token-hero-description">
-              MoonPod wants to put community keepsakes on a real lunar lander. We do not have a launch partner yet, 
-              so nothing is booked and nothing is for sale. Everything below describes the plan, not a finished service.
-            </p>
-            
-            <div class="token-metrics-strip">
-              <div class="metric-item">
-                <span class="metric-label">Status</span>
-                <span class="metric-value" id="presale-status">Prelaunch</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Supply</span>
-                <span class="metric-value" id="token-supply">8,888,888,888</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Chain</span>
-                <span class="metric-value">ETH Mainnet</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Ticker</span>
-                <span class="metric-value">$MOONPOD</span>
-              </div>
-            </div>
-            
-            <div class="token-hero-buttons">
-              <button class="token-btn-primary" id="presale-cta-btn">
-                <i class="fas fa-rocket"></i>
-                Join the Presale
-              </button>
-              <button class="token-btn-secondary" id="token-how-btn">
-                <i class="fas fa-info-circle"></i>
-                How the Token Works
-              </button>
-            </div>
-          </div>
-          
-          <div class="token-hero-right">
-            <div class="orbit-card">
-              <div class="orbit-card-header">
-                <img src="logo.png" alt="MoonPod" class="orbit-logo" />
-                <div class="orbit-badge">ERC-20</div>
-              </div>
-              
-              <div class="orbit-features">
-                <div class="orbit-feature">
-                  <span class="orbit-icon">🚀</span>
-                  <span>Planned Moon Mission</span>
-                </div>
-                <div class="orbit-feature">
-                  <span class="orbit-icon">🎯</span>
-                  <span>Meme Marketing Power</span>
-                </div>
-                <div class="orbit-feature">
-                  <span class="orbit-icon">🏆</span>
-                  <span>Access Tiers & Ranks</span>
-                </div>
-                <div class="orbit-feature">
-                  <span class="orbit-icon">💎</span>
-                  <span>Genesis Pod Airdrops</span>
-                </div>
-                <div class="orbit-feature">
-                  <span class="orbit-icon">🗳️</span>
-                  <span>Community Voting</span>
-                </div>
-                <div class="orbit-feature">
-                  <span class="orbit-icon">🌙</span>
-                  <span>Planned Keepsake Slots</span>
-                </div>
-              </div>
-              
-              <div class="orbit-card-footer">
-                <span>Genesis Pod Holders Get Priority</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<section id="today"><div class="wrap">
+<h2>Where we are today</h2>
+<p class="lead" style="margin:1rem 0 1.6rem">MoonPod is in prelaunch. Here is what we are working on.</p>
+<div class="card"><table class="ledger">
+<tr><th scope="row">The ride</th><td>We are lining up a place on a commercial lander. We will announce it here once it is confirmed.</td><td class="state now">In progress</td></tr>
+<tr><th scope="row">Write and test the token contracts</th><td>They run on a test network with play money. <a href="https://sepolia.etherscan.io/address/0x6fb04b88f19ba273752e6e18733d756b0a11d937">See the test token</a>.</td><td class="state now">In testing</td></tr>
+<tr><th scope="row">Outside security review</th><td>Someone independent checks the contracts before they hold real money.</td><td class="state now">Planned</td></tr>
+<tr><th scope="row">Legal review</th><td>Written approval of the sale terms comes before anyone can buy.</td><td class="state now">Planned</td></tr>
+<tr><th scope="row">Pods and $MOONPOD token</th><td>If someone offers to sell you either one today, it is a scam.</td><td class="state no">Not for sale yet</td></tr>
+</table></div>
+</div></section>
 
-      <!-- SECTION C: Key Metrics and Progress -->
-      <section class="metrics-section" id="metrics">
-        <div class="metrics-container">
-          <h2 class="section-title">Presale Metrics</h2>
-          
-          <div class="metrics-grid">
-            <div class="metric-card">
-              <div class="metric-card-value" id="total-supply-display">8,888,888,888</div>
-              <div class="metric-card-label">Total Supply</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-card-value" id="presale-allocation">40%</div>
-              <div class="metric-card-label">Presale Allocation</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-card-value" id="presale-price">TBA</div>
-              <div class="metric-card-label">Presale Price</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-card-value">ETH</div>
-              <div class="metric-card-label">Network</div>
-            </div>
-          </div>
-          
-          <div class="presale-progress-container">
-            <div class="progress-header">
-              <span class="progress-label">Presale Status</span>
-              <span class="progress-percentage">Not started</span>
-            </div>
-            <p class="progress-note">No sale is live. The presale opens only after the independent security review and final pricing approval. The full contract suite is already deployed and verified on Sepolia testnet.</p>
-          </div>
-          
-          <div class="contract-info">
-            <span class="contract-label">Contract Address:</span>
-            <span class="contract-address" id="token-contract-address">To Be Announced</span>
-          </div>
-          <div class="contract-info">
-            <span class="contract-label">Sepolia Testnet (rehearsal):</span>
-            <a class="contract-address" href="https://sepolia.etherscan.io/address/0x6fb04b88f19ba273752e6e18733d756b0a11d937" target="_blank" rel="noopener noreferrer">0x6fb0...d937 (verified source)</a>
-          </div>
-        </div>
-      </section>
+<section><div class="wrap">
+<h2>How it gets there</h2>
+<ol class="path">
+<li><h3>Collect</h3><p>888 people each get a Pod, which holds one message or one simple drawing.</p></li>
+<li><h3>Etch</h3><p>All 888 go onto one thin plate of about 50 to 100 grams. No battery, no electronics.</p></li>
+<li><h3>Ride</h3><p>The plate flies on a commercial lander that is already carrying other cargo.</p></li>
+<li><h3>Stay</h3><p>The lander touches down and the plate stays there, with everyone's words on it.</p></li>
+</ol>
+<p class="dim" style="margin-top:2rem">Space is hard. Missions can be late, and some landings fail.</p>
+</div></section>
 
-      <!-- SECTION D: How MoonPod Token Works -->
-      <section class="how-it-works-section" id="how-it-works">
-        <div class="how-container">
-          <h2 class="section-title">How MoonPod Token Works</h2>
-          <p class="section-subtitle">Three simple steps to join the lunar mission</p>
-          
-          <div class="steps-grid">
-            <div class="step-card">
-              <div class="step-number">1</div>
-              <div class="step-icon"><i class="fas fa-wallet"></i></div>
-              <h3 class="step-title">Connect & Join</h3>
-              <p class="step-description">The presale is not open. If it ever opens, it will be after a security review, a legal review and a signed launch partner.</p>
-            </div>
-            
-            <div class="step-card">
-              <div class="step-number">2</div>
-              <div class="step-icon"><i class="fas fa-coins"></i></div>
-              <h3 class="step-title">Hold & Rank Up</h3>
-              <p class="step-description">The plan is for tokens to unlock community ranks and access. None of this is live.</p>
-            </div>
-            
-            <div class="step-card">
-              <div class="step-number">3</div>
-              <div class="step-icon"><i class="fas fa-rocket"></i></div>
-              <h3 class="step-title">Launch to the Moon</h3>
-              <p class="step-description">The goal is to fly community keepsakes on a commercial lander. No flight is booked.</p>
-            </div>
-          </div>
-          
-          <a href="#utility" class="learn-more-link">
-            <span>Learn more about token utility</span>
-            <i class="fas fa-arrow-down"></i>
-          </a>
-        </div>
-      </section>
+<section><div class="wrap">
+<h2>888 Genesis Pods</h2>
+<p style="margin-top:1rem">A Pod is one place on the plate, recorded as an NFT so you can prove it is yours.</p>
+<div class="pods">
+<figure><img src="pod-public.jpg" width="640" height="640" loading="lazy" alt="Pod art: a glowing pink egg held by a blue crescent moon"><figcaption><strong>750 public</strong><br>Planned at 0.1 ETH each.</figcaption></figure>
+<figure><img src="pod-premium.jpg" width="640" height="640" loading="lazy" alt="Pod art: a glowing pink egg held by a teal crescent moon"><figcaption><strong>88 premium</strong><br>A larger place on the plate, from 0.25 ETH.</figcaption></figure>
+<figure><img src="pod-reserved.jpg" width="640" height="640" loading="lazy" alt="Pod art: a glowing pink egg held by a deep blue crescent moon"><figcaption><strong>50 reserved</strong><br>Held back for the team and partners.</figcaption></figure>
+</div>
+<p class="dim" style="margin-top:1.8rem">Later goals, if enough is raised: a second plate on a second lander as a backup, then tiny physical keepsakes.</p>
+</div></section>
 
-      <!-- SECTION E: Why MoonPod is Different -->
-      <section class="why-different-section" id="why-different">
-        <div class="why-container">
-          <h2 class="section-title">Why MoonPod is Different</h2>
-          <p class="section-subtitle">Not just another meme coin</p>
-          
-          <div class="comparison-grid">
-            <div class="comparison-card">
-              <div class="comparison-icon"><i class="fas fa-moon"></i></div>
-              <h3>The Goal: Actually Going</h3>
-              <p>Others say "to the moon" as a meme. MoonPod's goal is to send physical keepsakes to the lunar surface. We have not sent anything yet and have no launch partner.</p>
-            </div>
-            
-            <div class="comparison-card">
-              <div class="comparison-icon"><i class="fas fa-cube"></i></div>
-              <h3>Meme + Physical + Proof</h3>
-              <p>If a mission flies, we plan to publish proof of what was on board and record it on-chain.</p>
-            </div>
-            
-            <div class="comparison-card">
-              <div class="comparison-icon"><i class="fas fa-vote-yea"></i></div>
-              <h3>Utility-Driven Governance</h3>
-              <p>We plan to let the community vote on what goes to the Moon. Voting is not live, and no staking system exists.</p>
-            </div>
-            
-            <div class="comparison-card">
-              <div class="comparison-icon"><i class="fas fa-road"></i></div>
-              <h3>Long-Term Vision</h3>
-              <p>We would rather launch late than sell something we cannot deliver. A signed launch partner comes before any sale.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+<section><div class="wrap">
+<div class="stack card"><h2>The token sale</h2>
+<dl class="chips"><div><dt>Supply</dt><dd>8,888,888,888</dd></div><div><dt>Chain</dt><dd>Ethereum</dd></div><div><dt>Ticker</dt><dd>$MOONPOD</dd></div><div><dt>Presale</dt><dd>Being built</dd></div></dl>
+<p>We are building a presale for $MOONPOD to help pay for the ride. The rules we are building in:</p>
+<ul class="plain"><li>If the sale misses its minimum, buyers can take their ETH back.</li><li>If no ride is signed by the deadline, buyers can take their ETH back.</li><li>One price for everyone. No bonus rounds and no staking rewards.</li><li>Money for each extra goal stays locked until that goal has its own signed agreement.</li></ul>
+<p class="dim small">Network fees are not returned. The token is a way to take part, not an investment, and it may end up worth nothing. Price and dates will be published here before anything opens.</p></div>
+</div></section>
 
-      <!-- SECTION F: Token Utility and Gamification -->
-      <section class="utility-section" id="utility">
-        <div class="utility-container">
-          <h2 class="section-title">Utility & Ranks</h2>
-          <p class="section-subtitle">What we plan, none of it is live</p>
-          
-          <div class="utility-content">
-            <div class="utility-benefits">
-              <h3><i class="fas fa-gem"></i> Token Utility</h3>
-              <ul class="benefits-list">
-                <li>
-                  <i class="fas fa-check"></i>
-                  <span>Priority access or discounts for future moon payload slots</span>
-                </li>
-                <li>
-                  <i class="fas fa-check"></i>
-                  <span>Eligibility for airdrops connected to Genesis Pods and future missions</span>
-                </li>
-                <li>
-                  <i class="fas fa-check"></i>
-                  <span>Governance voting on what items or themes go to the Moon</span>
-                </li>
-                <li>
-                  <i class="fas fa-check"></i>
-                  <span>Access to token-gated content and mission briefings</span>
-                </li>
-                <li>
-                  <i class="fas fa-check"></i>
-                  <span>Community recognition for early supporters</span>
-                </li>
-              </ul>
-            </div>
-            
-            <div class="ranks-ladder">
-              <h3><i class="fas fa-trophy"></i> Gamified Ranks</h3>
-              <div class="rank-items">
-                <div class="rank-item rank-5">
-                  <div class="rank-badge">🌙</div>
-                  <div class="rank-info">
-                    <span class="rank-name">Moon Architect</span>
-                    <span class="rank-desc">Ultimate tier: Shape mission parameters and exclusive NFT drops</span>
-                  </div>
-                </div>
-                <div class="rank-item rank-4">
-                  <div class="rank-badge">🛸</div>
-                  <div class="rank-info">
-                    <span class="rank-name">Lunar Envoy</span>
-                    <span class="rank-desc">VIP access to all missions and priority payload slots</span>
-                  </div>
-                </div>
-                <div class="rank-item rank-3">
-                  <div class="rank-badge">👨‍🚀</div>
-                  <div class="rank-info">
-                    <span class="rank-name">Commander</span>
-                    <span class="rank-desc">Full governance rights and exclusive community access</span>
-                  </div>
-                </div>
-                <div class="rank-item rank-2">
-                  <div class="rank-badge">🚀</div>
-                  <div class="rank-info">
-                    <span class="rank-name">Astronaut</span>
-                    <span class="rank-desc">Enhanced voting power and airdrop multipliers</span>
-                  </div>
-                </div>
-                <div class="rank-item rank-1">
-                  <div class="rank-badge">🌍</div>
-                  <div class="rank-info">
-                    <span class="rank-name">Earthling</span>
-                    <span class="rank-desc">Entry tier: Basic access and community participation</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION G: Roadmap -->
-      <section class="roadmap-section" id="roadmap">
-        <div class="roadmap-container">
-          <h2 class="section-title">Mission Roadmap</h2>
-          <p class="section-subtitle">Our journey to the Moon and beyond</p>
-          
-          <div class="roadmap-timeline">
-            <div class="roadmap-phase phase-active">
-              <div class="phase-marker">1</div>
-              <div class="phase-content">
-                <h3>Phase 1: Genesis Launch</h3>
-                <p>Token design and smart contract deployment. Genesis Pod presale linking NFT holders to token airdrops. Community building on Discord and Telegram. Founding team expansion and technical infrastructure.</p>
-                <div class="phase-status">Current Phase</div>
-              </div>
-            </div>
-            
-            <div class="roadmap-phase">
-              <div class="phase-marker">2</div>
-              <div class="phase-content">
-                <h3>Phase 2: Token Launch</h3>
-                <p>$MOONPOD token listing on DEX and CEX platforms. Community expansion and marketing campaigns. First mission integrations with aerospace partners. Staking mechanics and governance activation.</p>
-              </div>
-            </div>
-            
-            <div class="roadmap-phase">
-              <div class="phase-marker">3</div>
-              <div class="phase-content">
-                <h3>Phase 3: Lunar Mission</h3>
-                <p>Full moon payload mission execution. Payload integration, testing, and manifest scheduling. On-chain verification of inclusion and launch milestones. Content documentation and proof release.</p>
-              </div>
-            </div>
-            
-            <div class="roadmap-phase">
-              <div class="phase-marker">4</div>
-              <div class="phase-content">
-                <h3>Phase 4: Expansion</h3>
-                <p>Expanded ecosystem with additional missions. Return mission concept development. Moon rock and artifact distribution. Museum and university partnerships for education outreach.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION H: FAQ -->
-      <section class="faq-section" id="faq">
-        <div class="faq-container">
-          <h2 class="section-title">Frequently Asked Questions</h2>
-          
-          <div class="faq-list">
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>What is MoonPod Token?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>$MOONPOD is a planned ERC-20 token on Ethereum. It exists only as a test on the Sepolia testnet. The plan is for it to support community ranks and voting on what MoonPod sends to the Moon. There is no token to buy today.</p>
-              </div>
-            </div>
-            
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>How is this different from a regular meme coin?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>The goal is different: we want to put real keepsakes on a real lunar lander. Today that is only a plan. We have no launch partner, no booked flight and no date.</p>
-              </div>
-            </div>
-            
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>What chain is MoonPod on?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>$MOONPOD will deploy on Ethereum Mainnet (ERC-20) after the independent security review. The full contract suite currently runs verified on Sepolia testnet. We chose Ethereum for its security, decentralization, and wide wallet compatibility. Future phases may include cross-chain deployment to Polygon and Arbitrum for lower gas costs.</p>
-              </div>
-            </div>
-            
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>How do I join the presale?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>You can't. No presale is open and no date is set. Do not send ETH to anyone who says otherwise.</p>
-              </div>
-            </div>
-            
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>What is the connection between the token and Genesis Pods?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>Genesis Pods are a planned NFT, meant to represent keepsake space on a future mission. No space is booked, so a Pod does not represent real space on a lander today. Minting is off.</p>
-              </div>
-            </div>
-            
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>When will the token go live on exchanges?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>There is no listing date and no promise of a listing.</p>
-              </div>
-            </div>
-            
-            <div class="faq-item">
-              <button class="faq-question">
-                <span>How risky is this investment?</span>
-                <i class="fas fa-chevron-down"></i>
-              </button>
-              <div class="faq-answer">
-                <p>Cryptocurrency investments carry significant risk. Token prices can be highly volatile and you may lose some or all of your investment. MoonPod makes no guarantees of returns or token price performance. This is a speculative investment. Only invest what you can afford to lose. Always do your own research (DYOR) before participating in any crypto project.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION I: Community CTA -->
-      <section class="community-section" id="community">
-        <div class="community-container">
-          <h2 class="section-title">Join the Mission</h2>
-          <p class="section-subtitle">Follow our journey and get presale updates</p>
-          
-          <div class="social-buttons">
-            <a href="https://x.com/moonpodspace" target="_blank" class="social-btn twitter-btn">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-              </svg>
-              <span>Follow on X</span>
-            </a>
-            <a href="https://t.me/moonpodspace" target="_blank" class="social-btn telegram-btn">
-              <i class="fab fa-telegram"></i>
-              <span>Join Telegram</span>
-            </a>
-            <a href="https://discord.gg/68HTfaNA2M" target="_blank" class="social-btn discord-btn">
-              <i class="fab fa-discord"></i>
-              <span>Join Discord</span>
-            </a>
-          </div>
-          
-          <p class="community-note">Join the community to follow mission updates, presale announcements, and connect with fellow lunatics.</p>
-        </div>
-      </section>
-
-      <!-- SECTION J: Page Break / Divider -->
-      <div class="chapter-divider">
-        <div class="divider-content">
-          <div class="divider-icon">🚀</div>
-          <h2>Chapter 2: Genesis Pods</h2>
-          <p>The planned NFT layer of MoonPod. Minting is off. No space on a lander is booked.</p>
-        </div>
-      </div>
-
-      <!-- SECTION K: Genesis Pods Legacy Section -->
-      <section class="genesis-section" id="genesis-pods">
-        <div class="genesis-header">
-          <h2 class="genesis-title">MoonPod Genesis Pods</h2>
-          <p class="genesis-subtitle">Minting stays off until the audit is done and a launch partner is signed. Pods are meant to represent keepsake space on a future mission.</p>
-        </div>
-        
-        <section class="hero">
-          <div class="logo-section">
-            <h1 class="project-title">MoonPod</h1>
-            <div class="logo-circle">
-              <img src="logo.png" alt="MoonPod Logo" class="logo" />
-            </div>
-            <div class="tagline">To The Moon. Literally.</div>
-          </div>
-
-          <div class="hero-content">
-            <h2 class="hero-title">Genesis Pods: Not For Sale</h2>
-            <div class="hero-subtitle">888 Genesis Pods. One Moon. Your legacy.</div>
-            
-            <div class="live-feed">
-              <span class="blinking-dot"></span>
-              <span id="live-status">MISSION LOG: Prelaunch. Genesis minting paused pending on-chain audit.</span>
-            </div>
-            
-            <div class="pod-counter-section">
-              <div class="pod-counter" id="pod-counter">Minting paused pending on-chain audit</div>
-              <div class="progress-bar">
-                <div class="progress-fill" id="progress-fill"></div>
-              </div>
-              
-            </div>
-            
-            <div class="presale-controls">
-              <div class="connection-section">
-                <button class="btn-glow" id="connect-btn">
-                  <i class="fas fa-wallet"></i>
-                  Connect Wallet
-                </button>
-                
-                <div class="network-status">
-                  <div class="mainnet-indicator">
-                    <span class="network-dot mainnet"></span>
-                    <span class="network-label">Ethereum Mainnet</span>
-                  </div>
-                </div>
-                
-                <div class="wallet-status" id="wallet-status" style="display:none">
-                  <div class="wallet-info">
-                    <i class="fas fa-check-circle"></i>
-                    <span>Connected: <span id="wallet-address"></span></span>
-                    <button class="disconnect-btn" id="disconnect-btn">
-                      <i class="fas fa-sign-out-alt"></i>
-                    </button>
-                  </div>
-                  <div class="network-info" id="network-info"></div>
-                </div>
-              </div>
-              
-              <div class="claim-section">
-                <div class="price-display">
-                  <div class="price-main">0.1 ETH</div>
-                  <div class="price-usd" id="price-usd">≈ $400 USD</div>
-                  <div class="eth-price-indicator">
-                    <span class="eth-current-label">ETH:</span>
-                    <span class="eth-price">Loading...</span>
-                    <span class="price-last-updated">Updating...</span>
-                  </div>
-                </div>
-                
-                <button class="btn-glow claim-btn" id="claim-btn" disabled>
-                  <i class="fas fa-rocket"></i>
-                  Mint Genesis Pod
-                </button>
-                
-                <div class="transaction-details" id="transaction-details" style="display: none;">
-                  <div class="detail-row">
-                    <span>Treasury Address:</span>
-                    <span class="address">0x6dE5dBB2381d8739093008C55AC750C4023922Fe</span>
-                  </div>
-                  <div class="detail-row">
-                    <span>Estimated Gas:</span>
-                    <span id="gas-estimate">~0.002 ETH</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="status-msg" id="status-msg"></div>
-            </div>
-            
-            
-          </div>
-        </section>
-        
-        <section class="benefits-section">
-          <h3>What Genesis Pods Are Planned To Do</h3>
-          <div class="benefits-grid">
-            <div class="benefit-card">
-              <div class="benefit-icon">🚀</div>
-              <h4>Genesis Pod NFT</h4>
-              <p>Planned: one Pod for one keepsake slot on a future mission, once space is booked</p>
-            </div>
-            <div class="benefit-card">
-              <div class="benefit-icon">💎</div>
-              <h4>Airdrops & Whitelist Access</h4>
-              <p>Planned: early access for Pod holders. Nothing is promised or live</p>
-            </div>
-            <div class="benefit-card">
-              <div class="benefit-icon">🌙</div>
-              <h4>Lunar Legacy</h4>
-              <p>The goal: your keepsake on the Moon. No flight is booked yet</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="tokenomics-section">
-          <h3>Genesis Pod Distribution</h3>
-          <div class="tokenomics-grid">
-            <div class="tokenomics-chart">
-              <div class="chart-container">
-                <canvas id="tokenChart" width="300" height="300"></canvas>
-              </div>
-            </div>
-            <div class="tokenomics-details">
-              <div class="token-item">
-                <div class="token-color public"></div>
-                <div class="token-info">
-                  <span class="token-label">Public Mint</span>
-                  <span class="token-percentage">84.5%</span>
-                </div>
-                <div class="token-amount">
-                  750 Pods @ 0.1 ETH
-                  <div class="base-price-usd">≈ $400</div>
-                </div>
-              </div>
-              <div class="token-item">
-                <div class="token-color premium"></div>
-                <div class="token-info">
-                  <span class="token-label">Premium/Auction</span>
-                  <span class="token-percentage">9.9%</span>
-                </div>
-                <div class="token-amount">
-                  88 Pods @ 0.25+ ETH
-                  <div class="premium-price-usd">≈ $1000+</div>
-                </div>
-              </div>
-              <div class="token-item">
-                <div class="token-color reserved"></div>
-                <div class="token-info">
-                  <span class="token-label">Reserved/Airdrops</span>
-                  <span class="token-percentage">5.6%</span>
-                </div>
-                <div class="token-amount">50 Pods (Strategic)</div>
-              </div>
-            </div>
-          </div>
-          <div class="token-stats">
-            <div class="stat-item">
-              <div class="stat-value">888</div>
-              <div class="stat-label">Total Genesis Pods</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-value">0.1 ETH</div>
-              <div class="stat-label">Base Price</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-value">Moon</div>
-              <div class="stat-label">Destination</div>
-            </div>
-          </div>
-        </section>
-
-        <section class="litepaper-section">
-          <h3>MoonPod Litepaper</h3>
-          <div class="litepaper-content">
-            <div class="litepaper-intro">
-              <div class="version-tag">Version 1.1 - August 2025</div>
-              <div class="tagline">"To The Moon. Literally."</div>
-            </div>
-            
-            <div class="litepaper-grid">
-              <div class="paper-section">
-                <h4>Genesis Pods</h4>
-                <p>Limited to 888 total supply during Phase 1. Planned price: 0.1 ETH per Pod. The idea is for each Pod to hold space for a personal message, photo or small keepsake on a lunar lander. No lander space is contracted, so Pods are not for sale.</p>
-                <p>Under the plan, Pods would also give access to exclusive Discord governance, future airdrops, and community-driven mission planning. Each Pod is an evolving NFT with upgrade hooks for expanded utility as missions progress.</p>
-              </div>
-              
-              <div class="paper-section">
-                <h4>Mission Architecture</h4>
-                <p>The plan has four phases. We are in the first.</p>
-                <p><strong>Genesis Phase:</strong> Community formation through NFT ownership, establishing governance foundation and technical infrastructure.</p>
-                <p><strong>Token Phase:</strong> $MOONPOD launch with staking mechanisms, enabling decentralized governance and community-driven mission planning.</p>
-                <p><strong>Deployment Phase:</strong> Aerospace partnerships, payload manifest scheduling, and on-chain verification of launch milestones.</p>
-                <p><strong>Return Phase:</strong> Lunar sample collection partnerships, artifact distribution, and educational collaboration with research institutions.</p>
-              </div>
-              
-              <div class="paper-section">
-                <h4>Fund Allocation</h4>
-                <p>If all 888 Pods sold at the base price, that would be about 88.8 ETH. Sales are off. The planned split:</p>
-                <p><strong>60% - Aerospace & Payload:</strong> Direct partnerships with lunar logistics providers, payload fabrication, and launch manifest inclusion.</p>
-                <p><strong>25% - Development:</strong> Smart contract audits, $MOONPOD token development, platform infrastructure, and community tools.</p>
-                <p><strong>10% - Operations:</strong> Community management, governance systems, educational partnerships, and ongoing platform maintenance.</p>
-                <p><strong>5% - Reserve:</strong> Emergency fund for mission contingencies, regulatory compliance, and unforeseen operational requirements.</p>
-              </div>
-              
-              <div class="paper-section">
-                <h4>Decentralized Governance</h4>
-                <p>The plan is for MoonPod to become a community-owned DAO, where Pod holders would shape mission decisions through decentralized governance, Direct voting on payload contents, mission parameters, and aerospace partnerships, Self-governing subDAOs for technical R&D, payload curation, and future lunar initiatives.</p>
-                <p>No DAO exists yet. Today MoonPod is run by Opin Global.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-      </section>
-
-      <footer>
-        <div class="footer-content">
-          <div class="footer-section">
-            <h4>MoonPod</h4>
-            <p>A plan for community keepsakes on the Moon. No launch partner signed yet.</p>
-            <div class="social-links">
-              <a href="https://discord.gg/68HTfaNA2M" aria-label="Discord" target="_blank"><i class="fab fa-discord"></i></a>
-              <a href="https://x.com/MoonPodSpace" aria-label="X" target="_blank"><span class="x-icon">𝕏</span></a>
-              <a href="https://t.me/moonpodspace" aria-label="Telegram" target="_blank"><i class="fab fa-telegram"></i></a>
-            </div>
-          </div>
-          <div class="footer-section">
-            <h4>Resources</h4>
-            <ul>
-              <li><a href="whitepaper.html">Official Whitepaper</a></li>
-              <li><a href="#">Smart Contract</a></li>
-              <li><a href="#faq">FAQ</a></li>
-            </ul>
-          </div>
-          <div class="footer-section">
-            <h4>Community</h4>
-            <ul>
-              <li><a href="https://discord.gg/68HTfaNA2M" target="_blank">Discord</a></li>
-              <li><a href="https://x.com/MoonPodSpace" target="_blank">X</a></li>
-              <li><a href="https://t.me/moonpodspace" target="_blank">Telegram</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <div>MoonPod © 2025 - To the Moon. Literally.</div>
-          <div class="legal-links">
-            <a href="privacy-policy.html">Privacy Policy</a>
-            <a href="terms-of-service.html">Terms of Service</a>
-          </div>
-        </div>
-      </footer>
-    </main>
-  </div>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
-  <script src="animations.js"></script>
-  <script src="tokenomics.js"></script>
-  <script src="price-feed.js"></script>
-  <script src="wallet-modern.js"></script>
-  <script src="smart-contract.js"></script>
-  <!-- legacy counter loader removed: no verified Genesis contract; static paused notice stays -->
-  <script src="main.js"></script>
+<section><div class="wrap"><div class="card stack">
+<h2>Follow the mission</h2>
+<p>We post news on all three, good or bad.</p>
+<div class="row"><a class="btn pink" href="https://x.com/MoonPodSpace">Follow on X</a><a class="btn ghost" href="https://t.me/moonpodofficial">Join Telegram</a><a class="btn ghost" href="https://discord.gg/68HTfaNA2M">Join Discord</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<p>To the Moon. Literally.<br>MoonPod is a project of Opin Global. © 2027</p>
+<a href="https://x.com/MoonPodSpace">X</a><a href="https://t.me/moonpodofficial">Telegram</a><a href="https://discord.gg/68HTfaNA2M">Discord</a>
+<a href="mailto:mission@moonpod.space">mission@moonpod.space</a><a href="terms-of-service.html">Terms</a><a href="privacy-policy.html">Privacy</a>
+</div></footer>
+<script src="plate.js"></script>
+<script src="animations.js"></script>
 </body>
 </html>

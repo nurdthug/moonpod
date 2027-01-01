@@ -1,213 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ - MoonPod</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="shortcut icon" href="logo.png">
-  <link rel="apple-touch-icon" href="logo.png">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoonPod questions and answers</title>
+<meta name="description" content="Straight answers about MoonPod: what is for sale (nothing yet), whether a ride is booked, and how refunds are planned to work.">
+<link rel="canonical" href="https://moonpod.space/faq.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MoonPod"><meta property="og:url" content="https://moonpod.space/faq.html">
+<meta property="og:title" content="MoonPod questions and answers"><meta property="og:description" content="Straight answers about MoonPod: what is for sale (nothing yet), whether a ride is booked, and how refunds are planned to work.">
+<meta property="og:image" content="https://moonpod.space/card-2027.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A metal plate etched with 888 messages. One sentence on the Moon.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@MoonPodSpace">
+<meta name="theme-color" content="#181836">
+<link rel="icon" href="logo-512.png" type="image/png"><link rel="apple-touch-icon" href="logo-512.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <div class="legal-page">
-    <nav class="legal-nav">
-      <a href="index.html" class="back-to-home">
-        <i class="fas fa-arrow-left"></i> Back to MoonPod
-      </a>
-    </nav>
-    
-    <div class="legal-content">
-      <h1>Frequently Asked Questions</h1>
-      <p class="effective-date">Updated: December 16, 2026</p>
-      
-      <div class="faq-container">
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>What is MoonPod? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>MoonPod is a plan to send community keepsakes to the Moon on a commercial lander. It is prelaunch: no launch partner is signed, no flight is booked, and nothing is for sale.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>How many Genesis Pods are available? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>None are for sale today. The plan is 888 Genesis Pods: 750 public sale (0.1 ETH each), 88 premium tier (0.25+ ETH), and 50 reserved for team/partnerships.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>What's the pricing structure? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>The planned price is 0.1 ETH for a standard Pod. Sales are off and prices may change. Do not send ETH to any MoonPod address.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>Is this a real lunar mission? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>Not yet. It is a plan. We have no agreement with a launch or lander company, no booked space and no date. We will say so here if that changes, and name the partner.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>Will there be a MoonPod token? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>Not immediately. Our "no token on day one" approach prioritizes mission success over speculation. Future tokenization will align with mission milestones and be exclusively available to Genesis Pod holders first.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>What can I include in my payload? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p><strong>Digital Content:</strong> Personal messages, family photos, artwork, music files, code snippets, poems, children's drawings (digitized), social media posts, memes, or crypto wallet signatures.</p>
-            <p><strong>Physical Items (micro-scale):</strong> Hair strands, fingernail clippings, pressed flowers, seeds, sand from meaningful locations, wedding ring engravings (laser-etched), handwritten notes on space-grade paper, or family heirloom fragments.</p>
-            <p><strong>Personal Items:</strong> Coordinates of birthplaces, timestamps of special moments, DNA data, fingerprints, voice recordings, or cultural symbols representing heritage.</p>
-            <p><strong>Creative Submissions:</strong> Original art, short stories, business logos, academic research, scientific formulas, or time capsule letters to future generations.</p>
-            <p>All items must meet strict aerospace safety standards and weight limits (typically under 1 gram). These are ideas only. The real rules would come from the launch partner.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>Who's behind MoonPod? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>MoonPod is a project of <strong>Opin Global</strong>, the company that builds and runs it. Questions go to <a href="mailto:mission@moonpod.space">mission@moonpod.space</a>.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>How do I verify my pod purchase? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>Pods are not for sale, so there is nothing to verify. If you sent ETH in the past, email mission@moonpod.space with the transaction link.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>What blockchain networks are supported? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>The plan is Ethereum. Only test contracts exist today, on the Sepolia testnet.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>When is the lunar mission launching? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>There is no date. First we need a signed launch partner.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>Are there governance benefits? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>Voting is planned, not live.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>Can I resell my Genesis Pod? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>There are no Pods to resell today. Do not buy one expecting it to gain value.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>What about the return mission? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>That is a long-term idea with no partner, budget or date.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFAQ(this)">
-            <h4>How do I stay updated? <i class="fas fa-chevron-down"></i></h4>
-          </div>
-          <div class="faq-answer">
-            <p>Join our Discord, follow X (@MoonPodSpace), and Telegram. Pod holders receive exclusive updates via email at mission@moonpod.space with mission progress and community announcements.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <footer>
-      <div class="footer-content">
-        <div class="footer-section">
-          <h4>MoonPod</h4>
-          <p>A plan for community keepsakes on the Moon. No launch partner signed yet.</p>
-          <div class="social-links">
-            <a href="https://discord.gg/68HTfaNA2M" aria-label="Discord" target="_blank"><i class="fab fa-discord"></i></a>
-            <a href="https://x.com/MoonPodSpace" aria-label="X" target="_blank"><span class="x-icon">𝕏</span></a>
-            <a href="https://t.me/moonpodofficial" aria-label="Telegram" target="_blank"><i class="fab fa-telegram"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <div>MoonPod © 2025 - A Launch by Opin Global</div>
-        <div class="legal-links">
-          <a href="privacy-policy.html">Privacy Policy</a>
-          <a href="terms-of-service.html">Terms of Service</a>
-        </div>
-      </div>
-    </footer>
-  </div>
-
-  <script>
-    function toggleFAQ(element) {
-      const faqItem = element.parentElement;
-      const answer = faqItem.querySelector('.faq-answer');
-      const chevron = element.querySelector('i');
-      
-      // Toggle the active class
-      faqItem.classList.toggle('active');
-      
-      // Toggle the chevron direction
-      if (faqItem.classList.contains('active')) {
-        chevron.classList.remove('fa-chevron-down');
-        chevron.classList.add('fa-chevron-up');
-        answer.style.maxHeight = answer.scrollHeight + 'px';
-      } else {
-        chevron.classList.remove('fa-chevron-up');
-        chevron.classList.add('fa-chevron-down');
-        answer.style.maxHeight = '0';
-      }
-    }
-
-    // Initialize all FAQ answers as collapsed
-    document.addEventListener('DOMContentLoaded', function() {
-      const answers = document.querySelectorAll('.faq-answer');
-      answers.forEach(answer => {
-        answer.style.maxHeight = '0';
-        answer.style.overflow = 'hidden';
-        answer.style.transition = 'max-height 0.3s ease';
-      });
-    });
-  </script>
+<div class="nebula" aria-hidden="true"></div><canvas id="space-canvas" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo-512.png" alt="" width="38" height="38"><span class="word">MoonPod</span></a>
+<nav aria-label="Main"><a href="index.html#today">Where we are</a><a href="whitepaper.html">White paper</a><a href="faq.html" aria-current=page>Questions</a></nav>
+</div></header>
+<main id="main">
+<section><div class="wrap doc"><h1>Questions</h1><p class="dim" style="margin:1rem 0 1.5rem">Updated January 1, 2027</p><details open><summary>Is anything for sale?</summary><p>No. Pods, the $MOONPOD token and the presale are all closed. Do not send ETH to anyone who says otherwise, even if they use our name or logo.</p></details><details open><summary>When is the ride to the Moon?</summary><p>We are lining it up now. We will announce the lander and the date here once they are confirmed.</p></details><details><summary>What can I put on the plate?</summary><p>One message of up to 88 letters, or one simple line drawing. The final rules will come from the lander company and the workshop that makes the plate.</p></details><details><summary>Can I send a physical object?</summary><p>Not on the first plate. Tiny physical keepsakes, around half a gram each, are our largest goal. They depend on how much is raised and what a lander company allows.</p></details><details><summary>What is a Pod?</summary><p>One of 888 places on the plate, recorded as an NFT on Ethereum. The plan is 750 Pods at 0.1 ETH, 88 larger ones from 0.25 ETH, and 50 held back for the team and partners. Prices may change before anything opens.</p></details><details><summary>What is the $MOONPOD token for?</summary><p>It is a community token. We plan to use it for votes on things like which drawings go on the plate. Voting is not live. It is not a share in a company, and nobody should buy it expecting to make money.</p></details><details><summary>Is there staking?</summary><p>No. Older versions of our site and white paper mentioned staking rewards. We have dropped that idea.</p></details><details><summary>Which blockchain does it use?</summary><p>Ethereum. Today only test contracts exist, on the Sepolia test network, using play money.</p></details><details><summary>What happens to my money if the ride never happens?</summary><p>Nothing can be bought today. In the sale we are building, the money stays locked until a ride is signed. If none is signed by the deadline, buyers can take their ETH back, minus network fees.</p></details><details><summary>What if the lander crashes?</summary><p>That can happen, and a ride that has flown cannot be refunded by us. One of our goals is a second plate on a second lander for exactly this reason.</p></details><details><summary>Who is behind MoonPod?</summary><p>Opin Global, the company that builds and runs it. Write to <a href="mailto:mission@moonpod.space">mission@moonpod.space</a>.</p></details><details><summary>I sent ETH in the past. What now?</summary><p>Email <a href="mailto:mission@moonpod.space">mission@moonpod.space</a> with a link to the transaction. Never send us, or anyone, your wallet's secret phrase.</p></details></div></section>
+</main>
+<footer><div class="wrap">
+<p>To the Moon. Literally.<br>MoonPod is a project of Opin Global. © 2027</p>
+<a href="https://x.com/MoonPodSpace">X</a><a href="https://t.me/moonpodofficial">Telegram</a><a href="https://discord.gg/68HTfaNA2M">Discord</a>
+<a href="mailto:mission@moonpod.space">mission@moonpod.space</a><a href="terms-of-service.html">Terms</a><a href="privacy-policy.html">Privacy</a>
+</div></footer>
+<script src="animations.js"></script>
 </body>
 </html>

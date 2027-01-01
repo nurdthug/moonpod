@@ -205,7 +205,7 @@ class SpaceAnimation {
 
 // Initialize animation when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
-  new SpaceAnimation();
+  if (document.getElementById('space-canvas') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) new SpaceAnimation();
 });
 
 // Utility function for smooth number animations

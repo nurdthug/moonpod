@@ -1,386 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MoonPod Whitepaper v1.1 | Official Documentation</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="shortcut icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoonPod white paper, version 2</title>
+<meta name="description" content="How MoonPod plans to land 888 messages on the Moon, how the money is meant to work, and what could go wrong.">
+<link rel="canonical" href="https://moonpod.space/whitepaper.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MoonPod"><meta property="og:url" content="https://moonpod.space/whitepaper.html">
+<meta property="og:title" content="MoonPod white paper, version 2"><meta property="og:description" content="How MoonPod plans to land 888 messages on the Moon, how the money is meant to work, and what could go wrong.">
+<meta property="og:image" content="https://moonpod.space/card-2027.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A metal plate etched with 888 messages. One sentence on the Moon.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@MoonPodSpace">
+<meta name="theme-color" content="#181836">
+<link rel="icon" href="logo-512.png" type="image/png"><link rel="apple-touch-icon" href="logo-512.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <canvas id="space-canvas"></canvas>
-    
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span>MoonPod</span>
-            </div>
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="faq.html">FAQ</a>
-                <a href="whitepaper.html" class="active">Whitepaper</a>
-            </div>
-        </div>
-    </nav>
+<div class="nebula" aria-hidden="true"></div><canvas id="space-canvas" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo-512.png" alt="" width="38" height="38"><span class="word">MoonPod</span></a>
+<nav aria-label="Main"><a href="index.html#today">Where we are</a><a href="whitepaper.html" aria-current=page>White paper</a><a href="faq.html">Questions</a></nav>
+</div></header>
+<main id="main">
 
-    <main class="container">
-        <div role="note" style="margin:24px 0;padding:18px 20px;border:2px solid #ffd166;border-radius:12px;background:#2a2410;color:#fff3c4;line-height:1.5">
-            <strong>Out of date. Read this first (December 16, 2026).</strong><br>
-            This August 2025 paper is kept for the record. Parts of it are not true today. MoonPod has no launch partner, no booked or contracted space on a lander, and no mission date. Genesis Pods and $MOONPOD are not for sale. Do not rely on this paper to make a purchase.
-        </div>
-        <section class="whitepaper-header">
-            <h1>📄 MoonPod Whitepaper</h1>
-            <div class="version-info">
-                <span class="version-tag">Version 1.1</span>
-                <span class="issued-by">Official Documentation</span>
-                <span class="date">August 2025</span>
-            </div>
-        </section>
-
-        <section class="whitepaper-content">
-            <div class="paper-section">
-                <h2>Overview</h2>
-                <p>MoonPod is the first fully decentralized space exploration project, enabling global participants to collectively fund and govern lunar missions without traditional aerospace gatekeepers. Through community-owned Genesis Pods, participants secure verified space aboard actual lunar payloads, creating a new paradigm where space exploration is controlled by the people, not corporations.</p>
-            </div>
-
-            <div class="paper-section">
-                <h2>The Vision</h2>
-                <p>For years, "to the Moon" was a meme. A mantra. A dream of digital riches. But today, lunar missions are real. Rockets are launching, and payload space is being claimed.</p>
-                
-                <p><strong>MoonPod makes you part of that legacy.</strong></p>
-                
-                <p>We're offering 888 Genesis Pods, NFT-backed claims, that secure your payload slot aboard a real Moon-bound delivery. Name. Message. Symbol. Wallet. Even creations. Etched into ultra-light material, sealed inside our capsule, and sent to the Moon.</p>
-                
-                <p><strong>Not metaphorically. Literally.</strong></p>
-                
-                <div class="vision-phases">
-                    <div class="phase-item">
-                        <h4>Phase One:</h4>
-                        <p>Own your Genesis Pod.</p>
-                    </div>
-                    <div class="phase-item">
-                        <h4>Phase Two:</h4>
-                        <p>$MOONPOD token. Staking. Governance.</p>
-                    </div>
-                    <div class="phase-item">
-                        <h4>Phase Three:</h4>
-                        <p>Payload deployment with aerospace partners.</p>
-                    </div>
-                    <div class="phase-item">
-                        <h4>Phase Four:</h4>
-                        <p>Moon rock retrieval. Sample distribution. Real-world returns.</p>
-                    </div>
-                </div>
-                
-                <p>This isn't just an NFT. It's a cosmic time capsule. A crypto-native lunar artifact.</p>
-                
-                <p><strong>You've said "to the Moon" a thousand times.</strong></p>
-                
-                <p><strong>Now you can mean it.</strong></p>
-            </div>
-
-            <div class="paper-section">
-                <h2>Genesis Pods: Your Lunar Payload Claim</h2>
-                <p><strong>Each Genesis Pod secures verified payload space aboard actual lunar missions.</strong> For 0.1 ETH, you don't just own an NFT. You own space allocation on the Moon.</p>
-                
-                <h3>What You're Buying</h3>
-                <p><strong>Physical lunar payload space.</strong> Your personal items, messages, photos, and small memorabilia, are etched into ultra-light materials and secured within our contracted lunar delivery.</p>
-                
-                <p>This isn't an NFT collection. This is lunar payload space. Your 0.1 ETH buys verified allocation aboard actual Moon missions.</p>
-            </div>
-
-            <div class="paper-section">
-                <h2>Executive Summary</h2>
-                <p>The space economy is projected to reach $1 trillion by 2040, yet individual participation remains limited to passive observation. MoonPod democratizes space exploration by enabling direct community participation in lunar missions through blockchain technology.</p>
-                
-                <div class="key-metrics">
-                    <div class="metric-item">
-                        <h4>888</h4>
-                        <span>Genesis Pods</span>
-                    </div>
-                    <div class="metric-item">
-                        <h4>0.1 ETH</h4>
-                        <span>Pod Price</span>
-                    </div>
-                    <div class="metric-item">
-                        <h4>2025-2026</h4>
-                        <span>Mission Timeline</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="paper-section">
-                <h2>Market Opportunity</h2>
-                <h3>Space Economy Growth</h3>
-                <ul>
-                    <li>Global space economy: $469 billion (2021) → $1 trillion projected (2040)</li>
-                    <li>Commercial lunar missions increasing 300% annually</li>
-                    <li>Private space companies raising $10+ billion annually</li>
-                    <li>Web3 community seeking tangible utility beyond speculation</li>
-                </ul>
-
-                <h3>Addressable Market</h3>
-                <ul>
-                    <li><strong>Primary:</strong> Crypto enthusiasts seeking utility-driven projects (50M+ users)</li>
-                    <li><strong>Secondary:</strong> Space exploration enthusiasts and collectors</li>
-                    <li><strong>Tertiary:</strong> Educational institutions and research organizations</li>
-                </ul>
-            </div>
-
-            <div class="paper-section">
-                <h2>Technology Stack</h2>
-                <h3>Blockchain Infrastructure</h3>
-                <ul>
-                    <li><strong>Smart Contracts:</strong> Ethereum mainnet deployment</li>
-                    <li><strong>NFT Standard:</strong> ERC-721 with evolving metadata</li>
-                    <li><strong>Governance:</strong> DAO implementation via OpenZeppelin</li>
-                    <li><strong>Multi-chain:</strong> Future deployment to Polygon, Arbitrum</li>
-                </ul>
-
-                <h3>Space Integration</h3>
-                <ul>
-                    <li><strong>Payload Verification:</strong> Cryptographic proofs of inclusion</li>
-                    <li><strong>Mission Tracking:</strong> Real-time telemetry integration</li>
-                    <li><strong>Launch Partners:</strong> Certified aerospace logistics providers</li>
-                </ul>
-            </div>
-
-            <div class="paper-section">
-                <h2>Tokenomics & Economics</h2>
-                <h3>Genesis Pod Distribution</h3>
-                <p><strong>888 Total Pods - Each Securing Physical Moon Space</strong></p>
-                <div class="tokenomics-breakdown">
-                    <div class="token-tier">
-                        <h4>Public Sale</h4>
-                        <div class="tier-details">
-                            <span>750 Pods @ 0.1 ETH</span>
-                            <span>Individual lunar payload slots</span>
-                            <span>75 ETH Total</span>
-                        </div>
-                    </div>
-                    <div class="token-tier">
-                        <h4>Premium Tier</h4>
-                        <div class="tier-details">
-                            <span>88 Pods @ 0.25+ ETH</span>
-                            <span>Enhanced payload capacity</span>
-                            <span>22+ ETH Total</span>
-                        </div>
-                    </div>
-                    <div class="token-tier">
-                        <h4>Reserved</h4>
-                        <div class="tier-details">
-                            <span>50 Pods</span>
-                            <span>Team & Community Partners</span>
-                        </div>
-                    </div>
-                </div>
-
-                <h3>Fund Allocation</h3>
-                <ul>
-                    <li><strong>60%</strong> - Aerospace partnerships & payload costs</li>
-                    <li><strong>25%</strong> - Technology development & smart contracts</li>
-                    <li><strong>10%</strong> - Community operations & marketing</li>
-                    <li><strong>5%</strong> - Legal & compliance</li>
-                </ul>
-            </div>
-
-            <div class="paper-section">
-                <h2>$MOONPOD Token Strategy</h2>
-                <h3>Launch Philosophy</h3>
-                <p>Unlike projects that rush token launches for immediate liquidity, MoonPod prioritizes utility development. The $MOONPOD token will launch aligned with mission milestones, not market speculation.</p>
-
-                <h3>Token Utility</h3>
-                <ul>
-                    <li><strong>Governance:</strong> DAO voting on mission parameters</li>
-                    <li><strong>Staking:</strong> Rewards for long-term participation</li>
-                    <li><strong>Access:</strong> Exclusive mission updates and content</li>
-                    <li><strong>Cross-Mission:</strong> Utility across multiple space projects</li>
-                </ul>
-
-                <h3>Distribution Schedule</h3>
-                <div class="distribution-timeline">
-                    <div class="timeline-item">
-                        <h4>Phase 1: Genesis (Current)</h4>
-                        <p>No token - focus on pod sales and community building</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h4>Phase 2: Token Launch</h4>
-                        <p>$MOONPOD deployment with governance and staking</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h4>Phase 3: Mission Integration</h4>
-                        <p>Token utility expansion and cross-chain deployment</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="paper-section">
-                <h2>Roadmap & Milestones</h2>
-                <div class="roadmap-timeline">
-                    <div class="roadmap-phase">
-                        <h3>Q3 2025 - Genesis Launch</h3>
-                        <ul>
-                            <li>888 Genesis Pods presale completion</li>
-                            <li>Community Discord expansion (5,000+ members)</li>
-                            <li>Smart contract audits and deployment</li>
-                            <li>Aerospace partnership negotiations</li>
-                        </ul>
-                    </div>
-
-                    <div class="roadmap-phase">
-                        <h3>Q4 2025 - Foundation</h3>
-                        <ul>
-                            <li>$MOONPOD token launch and initial distribution</li>
-                            <li>DAO governance implementation</li>
-                            <li>Payload design finalization</li>
-                            <li>Launch manifest booking</li>
-                        </ul>
-                    </div>
-
-                    <div class="roadmap-phase">
-                        <h3>Q1-Q2 2026 - Mission Execution</h3>
-                        <ul>
-                            <li>Payload integration and testing</li>
-                            <li>Launch certification and verification</li>
-                            <li>Real-time mission tracking implementation</li>
-                            <li>Community celebration events</li>
-                        </ul>
-                    </div>
-
-                    <div class="roadmap-phase">
-                        <h3>Q3-Q4 2026 - Expansion</h3>
-                        <ul>
-                            <li>Return mission planning initiation</li>
-                            <li>Multi-chain deployment (Polygon, Arbitrum)</li>
-                            <li>Educational partnerships and outreach</li>
-                            <li>Next mission pod series launch</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <div class="paper-section">
-                <h2>Team & Governance</h2>
-                <div class="team-profiles">
-                    <div class="profile">
-                        <h3>Opin Global</h3>
-                        <h4>Company behind MoonPod</h4>
-                        <p>MoonPod is a project of Opin Global, which is responsible for its technical development, finances, aerospace partnerships and compliance. Contact: mission@moonpod.space.</p>
-                    </div>
-                </div>
-
-                <h3>Advisory Board</h3>
-                <p>MoonPod is actively building an advisory board including:</p>
-                <ul>
-                    <li>Aerospace industry veterans</li>
-                    <li>Web3 protocol architects</li>
-                    <li>Space law and regulatory experts</li>
-                    <li>Community governance specialists</li>
-                </ul>
-            </div>
-
-            <div class="paper-section">
-                <h2>Risk Analysis</h2>
-                <h3>Technical Risks</h3>
-                <ul>
-                    <li><strong>Launch Delays:</strong> Aerospace missions subject to weather and technical delays</li>
-                    <li><strong>Payload Integration:</strong> Physical constraints may limit inclusion scope</li>
-                    <li><strong>Smart Contract Security:</strong> Code audits and formal verification required</li>
-                </ul>
-
-                <h3>Market Risks</h3>
-                <ul>
-                    <li><strong>Regulatory Changes:</strong> Space commerce and crypto regulations evolving</li>
-                    <li><strong>Competition:</strong> Other space-crypto projects entering market</li>
-                    <li><strong>Crypto Market:</strong> ETH price volatility affects purchasing power</li>
-                </ul>
-
-                <h3>Mitigation Strategies</h3>
-                <ul>
-                    <li>Multiple launch partner relationships</li>
-                    <li>Comprehensive legal compliance framework</li>
-                    <li>Conservative fund allocation and treasury management</li>
-                    <li>Strong community governance and transparency</li>
-                </ul>
-            </div>
-
-            <div class="paper-section">
-                <h2>Legal & Compliance</h2>
-                <h3>Corporate Structure</h3>
-                <p>MoonPod operates under Opin Global, a registered legal entity ensuring:</p>
-                <ul>
-                    <li>Regulatory compliance across jurisdictions</li>
-                    <li>Professional aerospace partnership contracts</li>
-                    <li>Intellectual property protection</li>
-                    <li>Community protection and transparency</li>
-                </ul>
-
-                <h3>Token Compliance</h3>
-                <p>All tokens and NFTs are positioned as digital collectibles and governance tools, not investment securities. MoonPod adheres to best practices for:</p>
-                <ul>
-                    <li>Fair launch principles</li>
-                    <li>Community-first distribution</li>
-                    <li>Transparent fund management</li>
-                    <li>Regular community reporting</li>
-                </ul>
-            </div>
-
-            <div class="paper-section">
-                <h2>Conclusion</h2>
-                <p>MoonPod represents a paradigm shift from speculative crypto projects to utility-driven space exploration. By combining blockchain technology with tangible lunar missions, we create unprecedented opportunities for community participation in humanity's cosmic future.</p>
-                
-                <p>Our conservative approach to tokenomics, emphasis on real aerospace partnerships, and commitment to transparency position MoonPod as a sustainable bridge between Web3 innovation and space exploration reality.</p>
-                
-                <div class="conclusion-cta">
-                    <h3>From Earth… to orbit… to impact.</h3>
-                    <p>Join the mission. Claim your pod. Make history.</p>
-                </div>
-            </div>
-
-            <div class="paper-section legal-footer">
-                <h2>Legal Disclaimers</h2>
-                <p><strong>Investment Risk:</strong> Genesis Pods and $MOONPOD tokens are digital collectibles with inherent risks. Past performance does not guarantee future results.</p>
-                
-                <p><strong>Mission Risk:</strong> Space missions involve technical risks beyond MoonPod's control. While we work with certified partners, mission success cannot be guaranteed.</p>
-                
-                <p><strong>Regulatory Risk:</strong> Cryptocurrency and space commerce regulations may impact project execution. MoonPod maintains legal compliance but cannot control regulatory changes.</p>
-                
-                <p class="copyright">© 2025 Opin Global. All rights reserved. This whitepaper is for informational purposes only and does not constitute investment advice.</p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>MoonPod</h4>
-                <p>A plan for community keepsakes on the Moon. No launch partner signed yet.</p>
-                <div class="social-links">
-                    <a href="https://discord.gg/68HTfaNA2M" aria-label="Discord" target="_blank"><i class="fab fa-discord"></i></a>
-                    <a href="https://x.com/MoonPodSpace" aria-label="X" target="_blank"><span class="x-icon">𝕏</span></a>
-                    <a href="https://t.me/moonpodofficial" aria-label="Telegram" target="_blank"><i class="fab fa-telegram"></i></a>
-                </div>
-            </div>
-            <div class="footer-section">
-                <h4>Legal</h4>
-                <ul>
-                    <li><a href="terms-of-service.html">Terms of Service</a></li>
-                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                    <li><a href="whitepaper.html">Official Whitepaper</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Contact</h4>
-                <p>Email: <a href="mailto:mission@moonpod.space">mission@moonpod.space</a></p>
-                <p>Built by <a href="https://opin.global" target="_blank">Opin Global</a></p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="animations.js"></script>
+<section><div class="wrap doc">
+<h1>MoonPod white paper</h1>
+<p class="dim" style="margin-top:1rem">Version 2, January 1, 2027. It replaces <a href="whitepaper-2025.html">the August 2025 version</a>.</p>
+<h2>In short</h2>
+<p>MoonPod wants to etch 888 messages from people around the world into one metal plate and land it on the Moon. The project is in prelaunch, and nothing is for sale yet.</p>
+<h2>The payload</h2>
+<p>One thin metal plate, planned at about 50 to 100 grams. It has no power, no electronics, no moving parts and nothing hazardous. Each of the 888 places holds a message of up to 88 letters or a simple line drawing.</p>
+<p>A passive plate is about the simplest cargo a lander can carry, which is why we start there. Size, metal and how it is attached will be settled with the lander company.</p>
+<h2>The ride</h2>
+<p>Commercial landers sell leftover space by weight. One published price we have seen is about $1.2 million per kilogram to the surface, which would put 50 to 100 grams at roughly $60,000 to $120,000. That is our estimate, not a quote. Small payloads can carry extra fees.</p>
+<p>We are lining up the ride now. We will announce the lander and the mission once they are confirmed.</p>
+<h2>Goals</h2>
+<div class="tablewrap"><table class="ledger"><tr><th scope="row">First goal</th><td>A ride for the etched plate.</td></tr><tr><th scope="row">Next</th><td>The full 100-gram plate, with the security, legal and public work paid for.</td></tr><tr><th scope="row">Then</th><td>A second plate on a second lander, in case the first one fails.</td></tr><tr><th scope="row">Largest</th><td>Tiny physical keepsakes, around half a gram per Pod.</td></tr></table></div>
+<p>Anything beyond that would be a new mission with its own plan and its own sale.</p>
+<h2>Pods</h2>
+<p>There will only ever be 888 Pods in this mission. Each is one place on the plate, recorded as an NFT on Ethereum. The plan is 750 at 0.1 ETH, 88 larger places from 0.25 ETH, and 50 held back for the team and partners. Pods open only after a ride is signed.</p>
+<h2>The $MOONPOD token</h2>
+<p>The supply is fixed at 8,888,888,888 and no more can be made. The token is for taking part: votes on things like which drawings go on the plate. Voting is not live.</p>
+<p>It gives no ownership in Opin Global, no share of any income and no promise of value. There is no staking, which is a change from the 2025 paper.</p>
+<h3>How the presale is being built</h3>
+<ul class="plain"><li>One price for everyone, with a small smallest buy and a limit per wallet.</li><li>A minimum for the whole sale. If it is missed, buyers can take their ETH back.</li><li>After the sale, the money stays locked until a signed ride agreement is recorded. If that does not happen by a fixed deadline, buyers can take their ETH back.</li><li>Each larger goal has its own locked share of the money and needs its own signed agreement. If one never gets signed, buyers can take back that part and keep their tokens.</li><li>Anyone can close the sale once it ends, so refunds never depend on us being around.</li><li>Team tokens stay locked for more than a year, then are released a little at a time.</li></ul>
+<p>Network fees are never returned. Price, limits, dates and the full split of the supply will be published before the sale opens.</p>
+<h2>What has to happen first</h2>
+<ul class="plain"><li>A confirmed offer for the ride</li><li>A legal review of the sale, including who may buy and where</li><li>An outside security review of the contracts</li><li>A shared wallet that needs more than one person to move money</li><li>A full rehearsal on a test network</li></ul>
+<h2>What could go wrong</h2>
+<ul class="plain"><li><strong>The ride.</strong> It may cost more than planned or fall through.</li><li><strong>Delays.</strong> Moon missions often slip by months or years.</li><li><strong>A failed launch or landing.</strong> The plate could be lost. Once a ride has flown, that money is spent.</li><li><strong>Contract mistakes.</strong> Testing and review lower the risk but do not remove it.</li><li><strong>A dishonest or mistaken agreement.</strong> The contract records a fingerprint of the signed agreement. It cannot check that it is real, which is why we will publish it.</li><li><strong>Rules.</strong> Laws on tokens and on space cargo differ by country and can change.</li><li><strong>Value.</strong> The token may be worth nothing and may be hard to sell.</li></ul>
+<h2>Who runs it</h2>
+<p>MoonPod is a project of Opin Global, which is responsible for the technical work, the money and the agreements. Community votes are planned, but today Opin Global makes the decisions. Write to <a href="mailto:mission@moonpod.space">mission@moonpod.space</a>.</p>
+<p class="dim small">This paper is information, not an offer to sell anything and not legal, tax or investment advice.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>To the Moon. Literally.<br>MoonPod is a project of Opin Global. © 2027</p>
+<a href="https://x.com/MoonPodSpace">X</a><a href="https://t.me/moonpodofficial">Telegram</a><a href="https://discord.gg/68HTfaNA2M">Discord</a>
+<a href="mailto:mission@moonpod.space">mission@moonpod.space</a><a href="terms-of-service.html">Terms</a><a href="privacy-policy.html">Privacy</a>
+</div></footer>
+<script src="animations.js"></script>
 </body>
 </html>
